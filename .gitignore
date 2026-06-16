@@ -1,0 +1,14 @@
+# Environments
+venv/
+env/
+.env
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Old requirements or temp files
+requirements-old.txt
+help.txt
