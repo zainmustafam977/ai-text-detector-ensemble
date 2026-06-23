@@ -523,9 +523,9 @@ with gr.Blocks(css=CSS, title="LLM Text Detector") as demo:
                Muhammad Zain-(F2023266257) 
                Muhammad Umar-(F20232661022)
 # Under Supervision of 
-               Dr.Professor Qamar Abbas Arbie
+               MAM NITASHA AROOJ
 ## Contact:
-               qamar.abbas@umt.edu.pk
+               nitasha.janjua@umt.edu.pk
 
 # Capabilities: 
 ## Ensemble detection · Hugging Face Spaces (For Deployment and Resources) · Independent Setup
