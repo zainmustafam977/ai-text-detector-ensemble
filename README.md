@@ -131,6 +131,6 @@ The methodology in this project is inspired by and builds upon the following res
 
 ---
 <div align="center">
-  <i>Built for university AI/NLP coursework under the supervision of Dr. Professor Qamar Abbas Arbie. All models are open-source.</i><br/>
+  <i>Built for university AI/NLP coursework under the supervision of MAM Nitasha Arooj. All models are open-source.</i><br/>
   <b>Authors:</b> Muhammad Zain & Muhammad Umar
 </div>
